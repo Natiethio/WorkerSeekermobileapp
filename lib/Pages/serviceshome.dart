@@ -348,6 +348,20 @@ class _ServicesHomePageState
             ),
           ),
         ),
+            ],
+          ),
+        ),
+
+        Expanded(
+          child: SingleChildScrollView(
+            physics:
+            const AlwaysScrollableScrollPhysics(
+              parent: BouncingScrollPhysics(),
+            ),
+            child: Column(
+              crossAxisAlignment:
+              CrossAxisAlignment.start,
+              children: [
 
         const SizedBox(height: 15),
 
@@ -408,20 +422,6 @@ class _ServicesHomePageState
         ),
 
         const SizedBox(height: 15),
-            ],
-          ),
-        ),
-
-        Expanded(
-          child: SingleChildScrollView(
-            physics:
-            const AlwaysScrollableScrollPhysics(
-              parent: BouncingScrollPhysics(),
-            ),
-            child: Column(
-              crossAxisAlignment:
-              CrossAxisAlignment.start,
-              children: [
 
         // ======================================================
         // POPULAR SERVICES GRID
